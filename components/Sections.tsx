@@ -50,6 +50,10 @@ export function Collage() {
   return (
     <div className="collage" aria-hidden="true" data-reveal>
       <div className="sheet" />
+      {/* eslint-disable @next/next/no-img-element */}
+      <img className="float f5" src="/img/cans/bucket-1.png" alt="" width={521} height={571} loading="lazy" />
+      <img className="float f6" src="/img/cans/ropp-2.png" alt="" width={172} height={172} loading="lazy" />
+      {/* eslint-enable @next/next/no-img-element */}
       <span className="cap">Coiled steel, where tinplate starts</span>
       <div className="blk">
         <YearsInBusiness />

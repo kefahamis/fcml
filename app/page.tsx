@@ -40,9 +40,15 @@ export default function Home() {
             className="art enter"
             style={d(4)}
             role="img"
-            aria-label="Rows of metal bottle closures, with a close-up of a part being measured"
+            aria-label="FCML cans and closures, with a close-up of a part being measured"
           >
             <div className="disc" />
+            {/* eslint-disable @next/next/no-img-element */}
+            <img className="float f1" src="/img/cans/san-1.png" alt="" width={1218} height={762} />
+            <img className="float f2" src="/img/cans/cyl-1.png" alt="" width={816} height={646} />
+            <img className="float f3" src="/img/cans/ropp-1.png" alt="" width={566} height={428} />
+            <img className="float f4" src="/img/cans/ropp-2.png" alt="" width={172} height={172} />
+            {/* eslint-enable @next/next/no-img-element */}
             <div className="mini" />
             <div className="stamp">
               <small>Since</small>1978
